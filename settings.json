@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "MCFleetSMP1.aternos.me",
+    "port": 44762,
     "version": "",
     "try-creative": false
   },
